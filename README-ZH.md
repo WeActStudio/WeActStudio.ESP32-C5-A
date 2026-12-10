@@ -2,7 +2,7 @@
 
 [English Version](./README.md)
 
-![WeAct ESP32-C5-A 开发板](Images/商品主图.png)
+![WeAct ESP32-C5-A 开发板](Images/商品主图_720.jpg)
 
 模组型号：ESP32C5-WROOM1-N16R8 ~~/ ESP32C5-WROOM1-N8R8 / ESP32C5-WROOM1-N8R4~~ 
 

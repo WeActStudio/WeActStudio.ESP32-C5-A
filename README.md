@@ -2,7 +2,7 @@
 
 [中文版本](./README-ZH.md)
 
-![WeAct ESP32-C5-A development board](Images/商品主图.png)
+![WeAct ESP32-C5-A development board](Images/商品主图_720.jpg)
 
 **Module Model**: ESP32C5-WROOM1-N16R8 / ~~ESP32C5-WROOM1-N8R8~~ / ~~ESP32C5-WROOM1-N8R4~~
 
